@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- SnapPrompt mark — "aperture": a ring + focal dot, reused everywhere the
+       brand shows up (toolbar icon, floating launcher, and as the loading/
+       success/fail glyph inside the panel itself, where the ring turns into
+       a spinning spectrum gradient or a checkmark/x). Single path idea, three
+       expressions. Color is intentionally NOT baked in — this file uses
+       currentColor so it can be dropped into light or dark UI, or recolored
+       via CSS, matching how it's actually used in content.js. -->
+  <circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+  <circle cx="12" cy="12" r="2" fill="currentColor"/>
+</svg>
